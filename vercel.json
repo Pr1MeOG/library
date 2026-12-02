@@ -1,8 +1,9 @@
 {
-  "rewrites": [
+  "redirects": [
     {
       "source": "/",
-      "destination": "/feature-login/login/login.html"
+      "destination": "/feature-login/login/login.html",
+      "permanent": false
     }
   ]
 }
