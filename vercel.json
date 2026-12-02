@@ -1,0 +1,8 @@
+{
+  "rewrites": [
+    {
+      "source": "/",
+      "destination": "/feature-login/login/login.html"
+    }
+  ]
+}
